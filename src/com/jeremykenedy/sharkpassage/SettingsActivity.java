@@ -28,7 +28,7 @@ public final class SettingsActivity extends Activity {
     content.addView(title);
     TextView description = new TextView(this);
     description.setText(
-        "Watch a whale shark glide past a ray, follow a hammerhead or visit a Bahamian reef."
+        "Watch independently swimming 3D great whites, whale sharks, hammerheads and reef sharks."
             + " Changes apply when the scene next starts.");
     description.setTextSize(17);
     content.addView(description);
@@ -57,9 +57,10 @@ public final class SettingsActivity extends Activity {
         labels[i] = Character.toUpperCase(value.charAt(0)) + value.substring(1);
       }
       if ("scene".equals(spec[0])) {
-        labels[0] = "Whale shark and ray";
+        labels[0] = "Whale sharks";
         labels[1] = "Scalloped hammerhead";
-        labels[2] = "Lemon sharks on the reef";
+        labels[2] = "Reef sharks";
+        labels[3] = "Great white sharks";
       }
       Spinner spinner = new Spinner(this);
       ArrayAdapter<String> adapter =

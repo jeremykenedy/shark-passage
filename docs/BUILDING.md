@@ -4,6 +4,6 @@ Use JDK 21, Android SDK platform 36, build-tools 36.0.0, Python 3.12, ShellCheck
 
 Run `bash test.sh` for host checks, then `bash build.sh --unsigned` for review. For a local signed build run `bash build.sh`. The first local build creates a unique keystore and password file under ~/.android. Preserve those files privately for future builds. A new signing key cannot update a copy installed from the public release.
 
-An Android media decoder feeds looping H.264 footage through a SurfaceTexture. An OpenGL ES shader applies the framing and water adjustments. All three clips are 1920x1080 at 30 fps. The app requests no Android permissions and makes no network requests. The separate installer downloads the release only when invoked.
+The native OpenGL ES 2.0 renderer shades a closed 3D body mesh, curved fins and moving underwater light. Each shark follows its own swimming path. The app requests no Android permissions and makes no network requests. The separate installer downloads the release only when invoked.
 
 The host coverage gates require 100% lines and branches for the settings resolver and Python installer. Device checks exercise the Android activities, provider, GL renderer and dream lifecycle separately.

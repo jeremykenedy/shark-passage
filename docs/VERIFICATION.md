@@ -1,4 +1,10 @@
-# Shark Passage 1.0.0 checks
+# Shark Passage verification
+
+## Version 1.1.0 candidate
+
+The native 3D renderer replaces the recorded clips. Local settings, installer, finite geometry and continuous motion tests pass. The signed renderer was reviewed on the Google TV API 34 emulator, including native settings, default Whale shark Preview and the Great White choice. Images at different times show movement. The final APK DEX matches the approved build. The physical measurements below apply to the earlier video renderer.
+
+# Historical version 1.0.0 checks
 
 | Device | Result |
 | --- | --- |

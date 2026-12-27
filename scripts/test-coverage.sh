@@ -17,7 +17,7 @@ fetch "$TOOLS/jacoco-cli.jar" \
   https://repo.maven.apache.org/maven2/org/jacoco/org.jacoco.cli/0.8.15/org.jacoco.cli-0.8.15-nodeps.jar \
   d2b74b20b415163c1f53261e7c5ef4445b788327094208ff821e0c2baf9bc8f1
 mkdir -p "$ROOT/build/tests"
-javac -d "$ROOT/build/tests" "$ROOT/src/com/jeremykenedy/sharkpassage/PassageOptions.java" "$ROOT/tests/PassageTest.java"
+javac -d "$ROOT/build/tests" "$ROOT/src/com/jeremykenedy/sharkpassage/PassageOptions.java" "$ROOT/src/com/jeremykenedy/sharkpassage/SharkMesh.java" "$ROOT/src/com/jeremykenedy/sharkpassage/SharkMotion.java" "$ROOT/tests/PassageTest.java"
 java "-javaagent:$TOOLS/jacoco-agent.jar=destfile=$ROOT/build/sharkpassage.exec" \
   -cp "$ROOT/build/tests" com.jeremykenedy.sharkpassage.PassageTest
 # Only Android-free settings logic belongs to this host gate.

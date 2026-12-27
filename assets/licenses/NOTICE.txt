@@ -3,8 +3,9 @@ Copyright 2026 Jeremy Kenedy
 
 The Android service, settings and installer adapt Alloy Tide by Jeremy Kenedy, Copyright 2026, Apache License 2.0. This edition uses its own renderer and controls.
 
-Playback adapts Grand Hearth by Jeremy Kenedy, Apache License 2.0.
-The following films retain their Creative Commons licenses. Changes include
+Historical playback adapted Grand Hearth by Jeremy Kenedy, Apache License 2.0.
+Version 1.1.0 uses original procedural 3D geometry and removes the recorded clips.
+The following historical films retain their Creative Commons licenses. Changes include
 selecting excerpts, removing audio where present, adjusting color, contrast
 and sharpness, blending the loop boundary and converting to H.264. The
 player can also adjust speed, framing, brightness, color and shading.

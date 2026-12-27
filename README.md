@@ -17,9 +17,9 @@
   <a href="https://github.com/sponsors/jeremykenedy"><img src="https://img.shields.io/badge/Sponsor-GitHub-pink.svg" alt="Sponsor on GitHub"></a>
 </p>
 
-[Download Shark Passage 1.0.0](https://github.com/jeremykenedy/shark-passage/releases/tag/v1.0.0) and choose **Preview animation** to try it on your TV. If you enjoy it, please star this repository on GitHub.
+[Download Shark Passage 1.1.0](https://github.com/jeremykenedy/shark-passage/releases/tag/v1.1.0) and choose **Preview animation** to try it on your TV. If you enjoy it, please star this repository on GitHub.
 
-[![Sharks in motion on Fire TV](art/screenshots/preview-firetv.png)](docs/CONFIGURATION.md)
+[![Great white sharks on Google TV](art/screenshots/white-api34-1.1.0.png)](docs/SCREENSHOTS.md)
 
 ## Table of contents
 
@@ -34,10 +34,10 @@
 
 | Feature | What you can do | Guide |
 | --- | --- | --- |
-| Scenes | Choose two aquarium views or a reef dive. | [Gallery](docs/CONFIGURATION.md) |
-| Playback | Slow down the tail strokes or watch at natural speed. | [Controls](docs/CONFIGURATION.md) |
+| Scenes | Swim with great white, whale, hammerhead or reef sharks. | [Gallery](docs/CONFIGURATION.md) |
+| Movement | Set swimming speed, current and independent animals. | [Controls](docs/CONFIGURATION.md) |
 | Framing | See the full scene or bring the sharks closer. | [Framing](docs/CONFIGURATION.md) |
-| Water | Set color, edge shade and brightness for your room. | [Lighting](docs/CONFIGURATION.md) |
+| Water | Set sunlight, particles, color, edge shade and brightness. | [Lighting](docs/CONFIGURATION.md) |
 
 ## Requirements
 
@@ -45,7 +45,7 @@ Android 6.0 (API 23) or newer with OpenGL ES 2.0. The installer needs Python 3 a
 
 ## Installation
 
-Download [the APK and checksum](https://github.com/jeremykenedy/shark-passage/releases/tag/v1.0.0). From a checkout of this repository, the guided installer can also download and check the latest release.
+Download [the APK and checksum](https://github.com/jeremykenedy/shark-passage/releases/tag/v1.1.0). From a checkout of this repository, the guided installer can also download and check the latest release.
 
 ```sh
 python3 install.py --serial YOUR_TV_IP:5555
@@ -77,12 +77,14 @@ Fire TV UI discovers an installed protected DreamService and opens its app-owned
 
 ## Documentation
 
-- [Controls and screenshots](docs/CONFIGURATION.md)
+- [Controls](docs/CONFIGURATION.md)
+- [Native screenshots](docs/SCREENSHOTS.md)
 - [Device checks](docs/VERIFICATION.md)
 - [Build and tests](docs/BUILDING.md)
 - [Integration guide](docs/INTEGRATION.md)
-- [Release notes](docs/v1.0.0.md)
+- [Release notes](docs/v1.1.0.md)
+- [Historical 1.0.0 notes](docs/v1.0.0.md)
 
 ## License
 
-The app uses the [Apache License 2.0](LICENSE). Footage by Jeremy Thompson, Nesnad and Diver Jackie retains its respective CC BY 2.0, 4.0 and 3.0 licenses. See [sources and changes](NOTICE).
+The app uses the [Apache License 2.0](LICENSE). Historical footage credits remain in [project notices](NOTICE).
